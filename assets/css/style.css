@@ -1,0 +1,7 @@
+body{
+   background-color:bisque;
+}
+.container-fluid{
+    margin: 0;
+    padding:0 !important;
+}
